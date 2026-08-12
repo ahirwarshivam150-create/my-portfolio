@@ -1,6 +1,17 @@
 import { BrowserRouter } from "react-router-dom";
 
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works, StarsCanvas } from "./components";
+import {
+  About,
+  Contact,
+  Education,
+  Hero,
+  Navbar,
+  Tech,
+  Works,
+  Certifications,
+  Footer,
+  StarsCanvas,
+} from "./components";
 
 const App = () => {
   return (
@@ -11,17 +22,18 @@ const App = () => {
           <Hero />
         </div>
         <About />
-        <Experience />
-        <Tech />
+        <Education />
         <Works />
-        <Feedbacks />
+        <Certifications />
+        <Tech />
         <div className='relative z-0'>
           <Contact />
           <StarsCanvas />
         </div>
+        <Footer />
       </div>
     </BrowserRouter>
   );
-}
+};
 
 export default App;
